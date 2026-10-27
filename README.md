@@ -218,5 +218,10 @@ Contributions are welcome! Please feel free to submit a Pull Request. For major 
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
+The MIT License covers the source code in this repository. Third-party components keep their own licenses:
+the FLAME head model used for FLAME-guided inference, the NeRSemble data used to train the released
+pretrained weights, and the InsightFace, VHAP and DINOv2 models and code are governed by the terms of their
+respective projects. Please review those terms before use.
+
 
 **Note**: This project is for research purposes. Please ensure you have appropriate rights and consent when using face data.
